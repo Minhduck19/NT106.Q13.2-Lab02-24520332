@@ -1,0 +1,29 @@
+--- BÁO CÁO DOANH THU PHÒNG VÉ ---
+Hạng: 1
+Tên phim: Mai
+Số lượng vé bán: 2
+Số lượng vé còn lại: 28
+Tỉ lệ vé đã bán: 6.67%
+Doanh thu: 400,000 đ
+----------------------------------------
+Hạng: 2
+Tên phim: Gặp lại chị bầu
+Số lượng vé bán: 4
+Số lượng vé còn lại: 11
+Tỉ lệ vé đã bán: 26.67%
+Doanh thu: 175,000 đ
+----------------------------------------
+Hạng: 3
+Tên phim: Tarot
+Số lượng vé bán: 2
+Số lượng vé còn lại: 13
+Tỉ lệ vé đã bán: 13.33%
+Doanh thu: 112,500 đ
+----------------------------------------
+Hạng: 4
+Tên phim: Đào, phở và piano
+Số lượng vé bán: 2
+Số lượng vé còn lại: 43
+Tỉ lệ vé đã bán: 4.44%
+Doanh thu: 56,250 đ
+----------------------------------------
